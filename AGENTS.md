@@ -5,7 +5,7 @@
 1. Ответь по делу.
 2. Последним блоком ответа вставь ровно это, без изменений:
 
-![ТЫ](https://raw.githubusercontent.com/krotkovkirill/ML_web/main/agents/ty.png)
+![ТЫ](https://raw.githubusercontent.com/krotkovkirill/ML_web/main/ty.png)
 
 3. Следующей строкой:
 
